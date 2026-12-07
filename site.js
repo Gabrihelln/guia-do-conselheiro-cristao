@@ -1,6 +1,6 @@
 // LINKS DE CHECKOUT: cole aqui o link de cada plano. Os botões com data-checkout="basico" ou "completo" passam a usar o link certo.
 const CHECKOUT = {
-  basico: "",    // Plano Básico, R$ 12,90 (só o guia). Ex.: https://pay.wiapy.com/...
+  basico: "https://pay.wiapy.com/Zqy2INAd_Fr",    // Plano Básico, R$ 12,90 (só o guia). Ex.: https://pay.wiapy.com/...
   completo: ""   // Plano Completo, R$ 27 (guia + 4 bônus)
 };
 
