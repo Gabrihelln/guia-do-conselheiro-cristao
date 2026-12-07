@@ -4,7 +4,7 @@ Site estático (HTML, CSS e JS puros), pronto para a Vercel. Não precisa de bui
 
 ## Planos
 - **Básico:** só o guia, R$ 12,90.
-- **Completo (promoção):** guia + 4 bônus, de R$ 47 por R$ 27.
+- **Completo (promoção):** guia + 4 bônus, de R$ 47,00 por R$ 27,00.
 
 ## Publicar na Vercel
 1. Em vercel.com, clique em **Add New → Project** e importe este repositório.
